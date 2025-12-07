@@ -1,3 +1,26 @@
 spring:
   application:
     name: funds-transfer-service
+  datasource:
+    url: jdbc:h2:mem:fundsdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: "true"
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8080
+
+jwt:
+  secret: "${JWT_SECRET:dev-secret}"
+  expiration-seconds: 3600
