@@ -11,7 +11,7 @@ import java.time.OffsetDateTime;
 
 public interface TransferRepository extends JpaRepository<Transfer, Long> {
 
-    Page<Transfer> findBySourceOrDestinationAccount(
+    Page<Transfer> findBySourceAccountOrDestinationAccount(
             String sourceAccount,
             String destinationAccount,
             Pageable pageable
