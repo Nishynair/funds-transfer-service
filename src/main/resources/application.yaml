@@ -1,4 +1,6 @@
 spring:
+  config:
+    import: "file:./secrets.properties"
   application:
     name: funds-transfer-service
   datasource:
