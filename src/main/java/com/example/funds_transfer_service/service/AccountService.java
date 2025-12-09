@@ -33,7 +33,7 @@ public class AccountService {
 
         Role currentUserRole = currentUser.getRole();
 
-        if(currentUserRole == Role.CUSTOMER){
+        if(currentUserRole.equals(Role.CUSTOMER)){
             // Customers can only request their own data
             if (!currentUser.getId().equals(requestedUser.getId())) {
                 throw new UnauthorizedException("Access denied");

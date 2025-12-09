@@ -16,6 +16,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/accounts")
 @RequiredArgsConstructor
+@Tag(name = "Accounts", description = "Account management APIs")
 public class AccountController {
 
     private final AccountService accountService;

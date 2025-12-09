@@ -26,3 +26,8 @@ server:
 jwt:
   secret: "${JWT_SECRET:dev-secret}"
   expiration-seconds: 3600
+
+logging:
+    level:
+      org.springdoc: DEBUG
+      io.swagger.v3: DEBUG
