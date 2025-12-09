@@ -24,7 +24,8 @@ server:
   port: 8080
 
 jwt:
-  secret: "${JWT_SECRET:dev-secret}"
+  # just set a default random secret so program runs even if user forgets secret
+  secret: "${JWT_SECRET:awZaS+jUZbCY2ACz682/dqQPg4nSWCPCqbz79+8E6YQ=}"
   expiration-seconds: 3600
 
 logging:
